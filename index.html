@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Žan – zanci19.github.io</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #141e30, #0b0c10);
+      color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .card {
+      background: rgba(10, 10, 15, 0.9);
+      border-radius: 20px;
+      padding: 2rem 2.5rem;
+      max-width: 640px;
+      width: 100%;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.45);
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    h1 {
+      font-size: 2.1rem;
+      margin-bottom: 0.4rem;
+    }
+    h2 {
+      font-size: 1rem;
+      font-weight: 500;
+      opacity: 0.8;
+      margin-bottom: 1.3rem;
+    }
+    p {
+      margin-bottom: 0.9rem;
+      line-height: 1.5;
+      opacity: 0.9;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin: 0.7rem 0 1.3rem;
+    }
+    .chip {
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.08);
+      opacity: 0.9;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.5rem;
+    }
+    .links a {
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.03);
+      color: #f5f5f5;
+      transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+    }
+    .links a:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      background: rgba(255,255,255,0.08);
+    }
+    .muted {
+      font-size: 0.8rem;
+      opacity: 0.65;
+      margin-top: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Žan Torkar</h1>
+    <h2>Student • Dev-in-progress • Athlete</h2>
+
+    <p>
+      Hey, I'm Žan – a student from Slovenia, coding enthusiast.
+      I’m learning web and app development and building projects like MacroPal
+      and my Red/Green Day calculator.
+    </p>
+
+    <div class="chips">
+      <span class="chip">Ionic React</span>
+      <span class="chip">TypeScript</span>
+      <span class="chip">Firebase</span>
+      <span class="chip">Fitness & nutrition</span>
+    </div>
+
+    <p>Some things I'm working on:</p>
+    <ul style="margin-left:1.2rem; margin-bottom:1rem; opacity:0.9;">
+      <li>MacroPal – nutrition & macro tracking app</li>
+      <li>Red or Green Day (RLGL) – “astrology-style” web tool</li>
+      <li>Learning more frontend dev & polishing UI/UX</li>
+    </ul>
+
+    <div class="links">
+      <a href="https://github.com/zanci19" target="_blank" rel="noreferrer">GitHub</a>
+      <!-- Add direct project links when ready -->
+      <!-- <a href="https://github.com/zanci19/MacroPal" target="_blank" rel="noreferrer">MacroPal repo</a> -->
+      <!-- <a href="https://your-rlgl-link-here" target="_blank" rel="noreferrer">Red/Green Day tool</a> -->
+    </div>
+
+    <p class="muted">
+      This site is a work in progress. I'll keep updating it as I build more cool stuff.
+    </p>
+  </main>
+</body>
+</html>
